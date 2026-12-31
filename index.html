@@ -4,14 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nivra Shop | Productos Importados & Personal Shopper</title>
-    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Cormorant Garamond & Playfair Display (Editorial Serif) + Inter (Clean Sans) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
-    <!-- Configuración personalizada de Tailwind con la paleta real de Nivra Shop -->
     <script>
         tailwind.config = {
             theme: {
@@ -46,37 +43,12 @@
             font-family: 'Inter', sans-serif;
             -webkit-font-smoothing: antialiased;
         }
-
-        /* Ocultar scrollbar horizontal manteniendo scroll táctil */
-        .no-scrollbar::-webkit-scrollbar {
-            display: none;
-        }
-        .no-scrollbar {
-            -ms-overflow-style: none;
-            scrollbar-width: none;
-        }
-
-        /* Transición suave para el drawer lateral */
-        .drawer-transition {
-            transition: transform 0.38s cubic-bezier(0.16, 1, 0.3, 1);
-        }
-
-        /* Estilo editorial del logo Nivra Shop */
-        .brand-lockup {
-            display: inline-flex;
-            flex-direction: column;
-            align-items: center;
-            line-height: 1;
-        }
-        .brand-lockup .brand-main {
-            font-family: 'Playfair Display', Georgia, serif;
-            letter-spacing: -0.02em;
-        }
-        .brand-lockup .brand-sub {
-            font-family: 'Cormorant Garamond', Georgia, serif;
-            margin-top: -0.18em;
-            letter-spacing: 0.04em;
-        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .drawer-transition { transition: transform 0.38s cubic-bezier(0.16, 1, 0.3, 1); }
+        .brand-lockup { display: inline-flex; flex-direction: column; align-items: center; line-height: 1; }
+        .brand-lockup .brand-main { font-family: 'Playfair Display', Georgia, serif; letter-spacing: -0.02em; }
+        .brand-lockup .brand-sub { font-family: 'Cormorant Garamond', Georgia, serif; margin-top: -0.18em; letter-spacing: 0.04em; }
     </style>
 </head>
 <body class="selection:bg-nivra-taupe selection:text-nivra-burgundy overflow-x-hidden">
@@ -85,17 +57,13 @@
     <header class="fixed top-0 left-0 right-0 z-40 bg-nivra-cream/92 backdrop-blur-md border-b border-nivra-taupeDark/70">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-20">
-                
-                <!-- Logo Nivra Shop con globo minimalista -->
                 <a href="#" class="flex items-center gap-3 group" aria-label="Nivra Shop Inicio">
                     <div class="relative w-10 h-10 flex items-center justify-center">
-                        <!-- Globo SVG sutil -->
-                        <svg viewBox="0 0 100 100" class="w-10 h-10 text-nivra-taupeDark group-hover:text-nivra-burgundyMuted/40 transition-colors" fill="none" stroke="currentColor" stroke-width="4">
+                        <img src="NIVRA SHOP.png" alt="Nivra Shop" class="w-10 h-10 object-contain rounded-full" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <svg style="display:none" viewBox="0 0 100 100" class="w-10 h-10 text-nivra-taupeDark" fill="none" stroke="currentColor" stroke-width="4">
                             <circle cx="50" cy="50" r="44"></circle>
                             <ellipse cx="50" cy="50" rx="22" ry="44"></ellipse>
                             <line x1="6" y1="50" x2="94" y2="50"></line>
-                            <path d="M12 28 Q50 38 88 28"></path>
-                            <path d="M12 72 Q50 62 88 72"></path>
                         </svg>
                     </div>
                     <div class="brand-lockup text-nivra-burgundy">
@@ -104,38 +72,26 @@
                     </div>
                 </a>
 
-                <!-- Enlaces de Navegación (Desktop) -->
                 <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-nivra-burgundyMuted">
                     <a href="#catalogo" class="hover:text-nivra-burgundy transition-colors">Catálogo</a>
                     <a href="#como-funciona" class="hover:text-nivra-burgundy transition-colors">Cómo funciona</a>
                     <a href="#encargos" class="hover:text-nivra-burgundy transition-colors">Encargos</a>
                 </nav>
 
-                <!-- Acciones derecha: Instagram + Carrito + Menú móvil -->
                 <div class="flex items-center gap-2 sm:gap-3">
-                    <!-- Enlace directo Instagram -->
-                    <a href="https://www.instagram.com/nivrashop.imp" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Nivra Shop" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-nivra-taupeDark text-xs font-medium text-nivra-burgundy hover:bg-nivra-taupe/60 transition-colors">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                            <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
-                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                            <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
-                        </svg>
+                    <a href="https://www.instagram.com/nivrashop.imp" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-nivra-taupeDark text-xs font-medium text-nivra-burgundy hover:bg-nivra-taupe/60 transition-colors">
                         @nivrashop.imp
                     </a>
 
-                    <!-- Botón Carrito -->
                     <button id="cart-toggle-btn" aria-label="Abrir carrito" class="relative p-2.5 rounded-full hover:bg-nivra-taupe/70 text-nivra-burgundy transition-colors flex items-center gap-1.5">
                         <svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
                             <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
                             <path d="M3 6h18"></path>
                             <path d="M16 10a4 4 0 0 1-8 0"></path>
                         </svg>
-                        <span id="cart-count" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 text-[11px] font-semibold bg-nivra-burgundy text-nivra-cream rounded-full transition-transform duration-200">
-                            0
-                        </span>
+                        <span id="cart-count" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 text-[11px] font-semibold bg-nivra-burgundy text-nivra-cream rounded-full">0</span>
                     </button>
 
-                    <!-- Botón Menú Móvil -->
                     <button id="mobile-menu-btn" aria-label="Abrir menú" class="md:hidden p-2.5 rounded-full hover:bg-nivra-taupe/70 text-nivra-burgundy transition-colors">
                         <svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
                             <line x1="4" x2="20" y1="12" y2="12"></line>
@@ -147,18 +103,16 @@
             </div>
         </div>
 
-        <!-- Menú Móvil -->
         <div id="mobile-menu" class="hidden md:hidden bg-nivra-cream border-t border-nivra-taupeDark/70 px-4 py-4 space-y-2 shadow-sm">
-            <a href="#catalogo" class="block py-2 text-sm font-medium text-nivra-burgundy hover:text-nivra-burgundyMuted mobile-nav-link">Catálogo</a>
-            <a href="#como-funciona" class="block py-2 text-sm font-medium text-nivra-burgundy hover:text-nivra-burgundyMuted mobile-nav-link">Cómo funciona</a>
-            <a href="#encargos" class="block py-2 text-sm font-medium text-nivra-burgundy hover:text-nivra-burgundyMuted mobile-nav-link">Encargos a pedido</a>
-            <a href="https://www.instagram.com/nivrashop.imp" target="_blank" rel="noopener noreferrer" class="block py-2 text-sm font-medium text-nivra-burgundyMuted hover:text-nivra-burgundy">Instagram @nivrashop.imp</a>
+            <a href="#catalogo" class="block py-2 text-sm font-medium text-nivra-burgundy mobile-nav-link">Catálogo</a>
+            <a href="#como-funciona" class="block py-2 text-sm font-medium text-nivra-burgundy mobile-nav-link">Cómo funciona</a>
+            <a href="#encargos" class="block py-2 text-sm font-medium text-nivra-burgundy mobile-nav-link">Encargos a pedido</a>
+            <a href="https://www.instagram.com/nivrashop.imp" target="_blank" rel="noopener noreferrer" class="block py-2 text-sm font-medium text-nivra-burgundyMuted">Instagram @nivrashop.imp</a>
         </div>
     </header>
 
     <!-- ================= 2. SECCIÓN HERO ================= -->
     <section class="relative pt-32 pb-20 lg:pt-40 lg:pb-28 bg-nivra-cream overflow-hidden">
-        <!-- Globo terráqueo SVG minimalista de fondo (inspirado directamente en el logo) -->
         <div class="absolute inset-0 flex items-center justify-center pointer-events-none select-none overflow-hidden">
             <svg viewBox="0 0 400 400" class="w-[340px] h-[340px] sm:w-[460px] sm:h-[460px] lg:w-[540px] lg:h-[540px] text-nivra-taupe opacity-95" fill="none" stroke="currentColor" stroke-width="11">
                 <circle cx="200" cy="200" r="180"></circle>
@@ -170,11 +124,10 @@
         </div>
 
         <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <p class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/85 border border-nivra-taupeDark text-nivra-burgundyMuted text-[11px] font-medium tracking-[0.18em] uppercase mb-6 shadow-xs">
+            <p class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/85 border border-nivra-taupeDark text-nivra-burgundyMuted text-[11px] font-medium tracking-[0.18em] uppercase mb-6">
                 Productos Importados &bull; Personal Shopper
             </p>
 
-            <!-- Lockup editorial principal -->
             <div class="mb-6">
                 <h1 class="brand-lockup text-nivra-burgundy mx-auto">
                     <span class="brand-main text-6xl sm:text-7xl lg:text-8xl font-bold leading-none">Nivra</span>
@@ -183,106 +136,59 @@
             </div>
 
             <p class="max-w-xl mx-auto text-base sm:text-lg text-nivra-muted font-light leading-relaxed mb-10">
-                Selección curada de productos importados 100% originales en stock y encargos personalizados a pedido desde el exterior.
+                Selección de productos importados 100% originales en stock y encargos personalizados a pedido desde el exterior.
             </p>
 
             <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-                <a href="#catalogo" class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-nivra-burgundy hover:bg-nivra-burgundyHover text-nivra-cream text-sm font-medium tracking-wide transition-all shadow-sm hover:shadow-md flex items-center justify-center gap-2">
+                <a href="#catalogo" class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-nivra-burgundy hover:bg-nivra-burgundyHover text-nivra-cream text-sm font-medium tracking-wide transition-all">
                     Ver catálogo en stock
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M5 12h14"></path>
-                        <path d="m12 5 7 7-7 7"></path>
-                    </svg>
                 </a>
-                <a href="#encargos" class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-white/90 hover:bg-nivra-taupe/50 text-nivra-burgundy border border-nivra-burgundy/25 text-sm font-medium tracking-wide transition-all flex items-center justify-center">
+                <a href="#encargos" class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-white/90 hover:bg-nivra-taupe/50 text-nivra-burgundy border border-nivra-burgundy/25 text-sm font-medium tracking-wide transition-all">
                     Hacer un encargo
                 </a>
             </div>
         </div>
     </section>
 
-    <!-- ================= 3. SECCIÓN CATÁLOGO INTERACTIVO ================= -->
+    <!-- ================= 3. SECCIÓN CATÁLOGO ================= -->
     <section id="catalogo" class="py-20 lg:py-24 bg-white border-y border-nivra-taupe">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            
-            <!-- Encabezado y controles -->
             <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
                 <div>
                     <p class="text-[11px] font-medium uppercase tracking-[0.2em] text-nivra-burgundyMuted mb-2">Disponibilidad inmediata</p>
-                    <h2 class="font-serif text-4xl sm:text-5xl font-medium text-nivra-burgundy leading-tight">Catálogo Seleccionado</h2>
+                    <h2 class="font-serif text-4xl sm:text-5xl font-medium text-nivra-burgundy leading-tight">Catálogo en Stock</h2>
                 </div>
 
-                <!-- Buscador + Toggle USD/ARS -->
-                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full lg:w-auto">
-                    <div class="relative flex-1 sm:w-72">
-                        <svg class="absolute left-3.5 top-1/2 -translate-y-1/2 text-nivra-muted pointer-events-none" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                            <circle cx="11" cy="11" r="8"></circle>
-                            <path d="m21 21-4.3-4.3"></path>
-                        </svg>
-                        <input 
-                            type="text" 
-                            id="search-input" 
-                            placeholder="Buscar producto o marca..." 
-                            class="w-full pl-10 pr-4 py-2.5 rounded-full bg-nivra-cream border border-nivra-taupeDark text-sm text-nivra-burgundy placeholder:text-nivra-muted focus:outline-none focus:border-nivra-burgundy focus:ring-1 focus:ring-nivra-burgundy transition-all"
-                        >
-                    </div>
-
-                    <!-- Switch de moneda USD / ARS -->
-                    <div class="inline-flex items-center p-1 rounded-full bg-nivra-cream border border-nivra-taupeDark self-start sm:self-auto" role="group" aria-label="Seleccionar moneda">
-                        <button type="button" id="currency-usd" class="currency-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-nivra-burgundy text-nivra-cream transition-all">
-                            USD
-                        </button>
-                        <button type="button" id="currency-ars" class="currency-btn px-3.5 py-1.5 rounded-full text-xs font-medium text-nivra-burgundyMuted hover:text-nivra-burgundy transition-all">
-                            ARS
-                        </button>
-                    </div>
+                <div class="relative w-full sm:w-72">
+                    <input
+                        type="text"
+                        id="search-input"
+                        placeholder="Buscar fragancia, crema o combo..."
+                        class="w-full px-4 py-2.5 rounded-full bg-nivra-cream border border-nivra-taupeDark text-sm text-nivra-burgundy placeholder:text-nivra-muted focus:outline-none focus:border-nivra-burgundy"
+                    >
                 </div>
             </div>
 
-            <!-- Filtros por categoría -->
             <div id="category-filters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-3 mb-8">
-                <button data-category="Todos" class="filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-all bg-nivra-burgundy text-nivra-cream">
-                    Todos
-                </button>
-                <button data-category="Perfumería" class="filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-all bg-nivra-cream text-nivra-burgundy border border-nivra-taupeDark hover:bg-nivra-taupe/70">
-                    Perfumería
-                </button>
-                <button data-category="Tecnología" class="filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-all bg-nivra-cream text-nivra-burgundy border border-nivra-taupeDark hover:bg-nivra-taupe/70">
-                    Tecnología
-                </button>
-                <button data-category="Cuidado Personal" class="filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-all bg-nivra-cream text-nivra-burgundy border border-nivra-taupeDark hover:bg-nivra-taupe/70">
-                    Cuidado Personal
-                </button>
-                <button data-category="Accesorios" class="filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-all bg-nivra-cream text-nivra-burgundy border border-nivra-taupeDark hover:bg-nivra-taupe/70">
-                    Accesorios
-                </button>
-                <button data-category="Hogar" class="filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-all bg-nivra-cream text-nivra-burgundy border border-nivra-taupeDark hover:bg-nivra-taupe/70">
-                    Hogar
-                </button>
+                <button data-category="Todos" class="filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap bg-nivra-burgundy text-nivra-cream">Todos</button>
+                <button data-category="Body Splash" class="filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap bg-nivra-cream text-nivra-burgundy border border-nivra-taupeDark">Body Splash</button>
+                <button data-category="Cremas" class="filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap bg-nivra-cream text-nivra-burgundy border border-nivra-taupeDark">Cremas</button>
+                <button data-category="Combos" class="filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap bg-nivra-cream text-nivra-burgundy border border-nivra-taupeDark">Combos</button>
             </div>
 
-            <!-- Nota tipo de cambio -->
-            <p id="rate-note" class="hidden text-[11px] text-nivra-muted mb-6 italic">
-                * Precios en ARS estimados a referencia ($1.250 por USD). El valor final se confirma al momento de coordinar el pedido.
-            </p>
+            <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-7"></div>
 
-            <!-- Grilla de Productos -->
-            <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-7">
-                <!-- Generado por JS -->
-            </div>
-
-            <!-- Estado vacío -->
             <div id="empty-state" class="hidden text-center py-16">
                 <p class="font-serif text-2xl text-nivra-burgundy mb-2">No encontramos ese producto en stock</p>
-                <p class="text-sm text-nivra-muted mb-5">Podemos traértelo especialmente en nuestro próximo viaje.</p>
-                <a href="#encargos" class="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-nivra-burgundy text-nivra-cream text-xs font-medium hover:bg-nivra-burgundyHover transition-colors">
+                <p class="text-sm text-nivra-muted mb-5">Podemos consultarlo en nuestro próximo ingreso.</p>
+                <a href="#encargos" class="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-nivra-burgundy text-nivra-cream text-xs font-medium">
                     Ir a Encargos a pedido
                 </a>
             </div>
         </div>
     </section>
 
-    <!-- ================= 4. SECCIÓN CÓMO FUNCIONA ================= -->
+    <!-- ================= 4. CÓMO FUNCIONA ================= -->
     <section id="como-funciona" class="py-20 lg:py-24 bg-nivra-cream">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-2xl mx-auto mb-14">
@@ -291,629 +197,260 @@
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
-                <!-- Paso 1 -->
-                <div class="bg-white p-8 rounded-2xl border border-nivra-taupeDark/80 hover:border-nivra-burgundy/30 transition-colors">
-                    <div class="flex items-center justify-between mb-6">
-                        <span class="font-serif text-4xl font-semibold text-nivra-taupeDark">01</span>
-                        <div class="w-11 h-11 rounded-full bg-nivra-cream border border-nivra-taupe flex items-center justify-center text-nivra-burgundy">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
-                                <path d="M3 6h18"></path>
-                                <path d="M16 10a4 4 0 0 1-8 0"></path>
-                            </svg>
-                        </div>
-                    </div>
-                    <h3 class="font-serif text-2xl font-medium text-nivra-burgundy mb-2.5">Elegís o pedís tu producto</h3>
-                    <p class="text-sm text-nivra-muted leading-relaxed">
-                        Seleccionás desde nuestro catálogo disponible o nos enviás el nombre o enlace del producto importado que buscás.
-                    </p>
+                <div class="bg-white p-8 rounded-2xl border border-nivra-taupeDark/80">
+                    <span class="font-serif text-4xl font-semibold text-nivra-taupeDark block mb-4">01</span>
+                    <h3 class="font-serif text-2xl font-medium text-nivra-burgundy mb-2">Elegís tu producto</h3>
+                    <p class="text-sm text-nivra-muted">Sumá al carrito lo que te guste del stock disponible o pedinos algo puntual.</p>
                 </div>
-
-                <!-- Paso 2 -->
-                <div class="bg-white p-8 rounded-2xl border border-nivra-taupeDark/80 hover:border-nivra-burgundy/30 transition-colors">
-                    <div class="flex items-center justify-between mb-6">
-                        <span class="font-serif text-4xl font-semibold text-nivra-taupeDark">02</span>
-                        <div class="w-11 h-11 rounded-full bg-nivra-cream border border-nivra-taupe flex items-center justify-center text-nivra-burgundy">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
-                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
-                            </svg>
-                        </div>
-                    </div>
-                    <h3 class="font-serif text-2xl font-medium text-nivra-burgundy mb-2.5">Confirmás tu encargo</h3>
-                    <p class="text-sm text-nivra-muted leading-relaxed">
-                        Te enviamos la cotización exacta y coordinamos el pedido de forma directa por Instagram DM o WhatsApp.
-                    </p>
+                <div class="bg-white p-8 rounded-2xl border border-nivra-taupeDark/80">
+                    <span class="font-serif text-4xl font-semibold text-nivra-taupeDark block mb-4">02</span>
+                    <h3 class="font-serif text-2xl font-medium text-nivra-burgundy mb-2">Confirmás por Instagram</h3>
+                    <p class="text-sm text-nivra-muted">Copiá el resumen de tu pedido y enviálo directo a @nivrashop.imp.</p>
                 </div>
-
-                <!-- Paso 3 -->
-                <div class="bg-white p-8 rounded-2xl border border-nivra-taupeDark/80 hover:border-nivra-burgundy/30 transition-colors">
-                    <div class="flex items-center justify-between mb-6">
-                        <span class="font-serif text-4xl font-semibold text-nivra-taupeDark">03</span>
-                        <div class="w-11 h-11 rounded-full bg-nivra-cream border border-nivra-taupe flex items-center justify-center text-nivra-burgundy">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path>
-                                <path d="m3.3 7 8.7 5 8.7-5"></path>
-                                <path d="M12 22V12"></path>
-                            </svg>
-                        </div>
-                    </div>
-                    <h3 class="font-serif text-2xl font-medium text-nivra-burgundy mb-2.5">Lo recibís en tus manos</h3>
-                    <p class="text-sm text-nivra-muted leading-relaxed">
-                        Una vez que ingresa, coordinamos entrega en mano o envío seguro a tu domicilio con embalaje cuidado.
-                    </p>
+                <div class="bg-white p-8 rounded-2xl border border-nivra-taupeDark/80">
+                    <span class="font-serif text-4xl font-semibold text-nivra-taupeDark block mb-4">03</span>
+                    <h3 class="font-serif text-2xl font-medium text-nivra-burgundy mb-2">Coordinamos la entrega</h3>
+                    <p class="text-sm text-nivra-muted">Retiro o envío acordado con embalaje cuidado.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ================= 5. SECCIÓN ENCARGOS A PEDIDO ================= -->
+    <!-- ================= 5. ENCARGOS A PEDIDO ================= -->
     <section id="encargos" class="py-20 lg:py-24 bg-white border-t border-nivra-taupe">
         <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="bg-nivra-cream rounded-3xl p-7 sm:p-12 border border-nivra-taupeDark/90">
                 <div class="text-center max-w-lg mx-auto mb-10">
                     <p class="text-[11px] font-medium uppercase tracking-[0.2em] text-nivra-burgundyMuted mb-2">Personal Shopper</p>
                     <h2 class="font-serif text-4xl sm:text-5xl font-medium text-nivra-burgundy mb-3">Encargos a pedido</h2>
-                    <p class="text-sm text-nivra-muted leading-relaxed">
-                        ¿Buscás un perfume, dispositivo o accesorio puntual? Completá los datos y generamos tu consulta lista para enviar.
-                    </p>
+                    <p class="text-sm text-nivra-muted">Completá los datos y generamos tu consulta lista para enviar.</p>
                 </div>
 
                 <form id="custom-order-form" class="space-y-4">
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
                         <div class="sm:col-span-2">
                             <label for="order-product" class="block text-[11px] font-medium uppercase tracking-wider text-nivra-burgundy mb-1.5">Producto o enlace</label>
-                            <input 
-                                type="text" 
-                                id="order-product" 
-                                required
-                                placeholder="Ej: AirPods Pro 2 o link de referencia"
-                                class="w-full px-4 py-3 rounded-xl bg-white border border-nivra-taupeDark text-sm text-nivra-burgundy placeholder:text-nivra-muted/70 focus:outline-none focus:border-nivra-burgundy focus:ring-1 focus:ring-nivra-burgundy"
-                            >
+                            <input type="text" id="order-product" required placeholder="Ej: Body Splash Bare Vanilla" class="w-full px-4 py-3 rounded-xl bg-white border border-nivra-taupeDark text-sm text-nivra-burgundy">
                         </div>
                         <div>
                             <label for="order-qty" class="block text-[11px] font-medium uppercase tracking-wider text-nivra-burgundy mb-1.5">Cantidad</label>
-                            <input 
-                                type="number" 
-                                id="order-qty" 
-                                min="1" 
-                                value="1"
-                                required
-                                class="w-full px-4 py-3 rounded-xl bg-white border border-nivra-taupeDark text-sm text-nivra-burgundy focus:outline-none focus:border-nivra-burgundy focus:ring-1 focus:ring-nivra-burgundy"
-                            >
+                            <input type="number" id="order-qty" min="1" value="1" required class="w-full px-4 py-3 rounded-xl bg-white border border-nivra-taupeDark text-sm text-nivra-burgundy">
                         </div>
                     </div>
 
                     <div>
-                        <label for="order-contact" class="block text-[11px] font-medium uppercase tracking-wider text-nivra-burgundy mb-1.5">Tu nombre y contacto (IG o WhatsApp)</label>
-                        <input 
-                            type="text" 
-                            id="order-contact" 
-                            required
-                            placeholder="Ej: Sofía · @sofia.ok"
-                            class="w-full px-4 py-3 rounded-xl bg-white border border-nivra-taupeDark text-sm text-nivra-burgundy placeholder:text-nivra-muted/70 focus:outline-none focus:border-nivra-burgundy focus:ring-1 focus:ring-nivra-burgundy"
-                        >
+                        <label for="order-contact" class="block text-[11px] font-medium uppercase tracking-wider text-nivra-burgundy mb-1.5">Tu nombre y contacto</label>
+                        <input type="text" id="order-contact" required placeholder="Ej: Sofía · @sofia.ok" class="w-full px-4 py-3 rounded-xl bg-white border border-nivra-taupeDark text-sm text-nivra-burgundy">
                     </div>
 
                     <div>
-                        <label for="order-notes" class="block text-[11px] font-medium uppercase tracking-wider text-nivra-burgundy mb-1.5">Notas adicionales (opcional)</label>
-                        <textarea 
-                            id="order-notes" 
-                            rows="3"
-                            placeholder="Color, capacidad, tamaño en ml, tono..."
-                            class="w-full px-4 py-3 rounded-xl bg-white border border-nivra-taupeDark text-sm text-nivra-burgundy placeholder:text-nivra-muted/70 focus:outline-none focus:border-nivra-burgundy focus:ring-1 focus:ring-nivra-burgundy resize-none"
-                        ></textarea>
+                        <label for="order-notes" class="block text-[11px] font-medium uppercase tracking-wider text-nivra-burgundy mb-1.5">Notas adicionales</label>
+                        <textarea id="order-notes" rows="3" placeholder="Versión shimmer o normal, entrega..." class="w-full px-4 py-3 rounded-xl bg-white border border-nivra-taupeDark text-sm text-nivra-burgundy resize-none"></textarea>
                     </div>
 
-                    <button type="submit" class="w-full py-3.5 px-6 rounded-full bg-nivra-burgundy hover:bg-nivra-burgundyHover text-nivra-cream text-sm font-medium tracking-wide transition-all shadow-sm flex items-center justify-center gap-2">
+                    <button type="submit" class="w-full py-3.5 px-6 rounded-full bg-nivra-burgundy hover:bg-nivra-burgundyHover text-nivra-cream text-sm font-medium">
                         Generar mensaje de encargo
-                        <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                            <line x1="22" x2="11" y1="2" y2="13"></line>
-                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
-                        </svg>
                     </button>
                 </form>
 
-                <!-- Resultado formateado -->
                 <div id="custom-order-result" class="hidden mt-7 p-5 bg-white rounded-2xl border border-nivra-taupeDark">
-                    <p class="text-xs font-medium text-nivra-burgundy mb-2.5 flex items-center gap-1.5">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
-                            <polyline points="22 4 12 14.01 9 11.01"></polyline>
-                        </svg>
-                        Mensaje listo para enviar por Instagram o WhatsApp
-                    </p>
                     <pre id="custom-order-text" class="text-xs sm:text-sm text-nivra-ink bg-nivra-cream p-4 rounded-xl whitespace-pre-wrap font-sans border border-nivra-taupe mb-4"></pre>
                     <div class="flex flex-col sm:flex-row gap-3">
-                        <button id="copy-custom-btn" type="button" class="flex-1 py-2.5 px-4 rounded-full bg-nivra-burgundy hover:bg-nivra-burgundyHover text-nivra-cream text-xs font-medium transition-colors flex items-center justify-center gap-2">
-                            Copiar mensaje
-                        </button>
-                        <a href="https://www.instagram.com/nivrashop.imp" target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 px-4 rounded-full border border-nivra-burgundy text-nivra-burgundy hover:bg-nivra-taupe/50 text-xs font-medium transition-colors flex items-center justify-center gap-2">
-                            Abrir @nivrashop.imp
-                        </a>
+                        <button id="copy-custom-btn" type="button" class="flex-1 py-2.5 px-4 rounded-full bg-nivra-burgundy text-nivra-cream text-xs font-medium">Copiar mensaje</button>
+                        <a href="https://www.instagram.com/nivrashop.imp" target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 px-4 rounded-full border border-nivra-burgundy text-nivra-burgundy text-xs font-medium text-center">Abrir @nivrashop.imp</a>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ================= 6. FOOTER MINIMALISTA ================= -->
+    <!-- ================= 6. FOOTER ================= -->
     <footer class="bg-nivra-cream border-t border-nivra-taupeDark/70 py-12">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
-            <div class="flex items-center gap-3">
-                <svg viewBox="0 0 100 100" class="w-9 h-9 text-nivra-taupeDark" fill="none" stroke="currentColor" stroke-width="4">
-                    <circle cx="50" cy="50" r="44"></circle>
-                    <ellipse cx="50" cy="50" rx="22" ry="44"></ellipse>
-                    <line x1="6" y1="50" x2="94" y2="50"></line>
-                    <path d="M12 28 Q50 38 88 28"></path>
-                    <path d="M12 72 Q50 62 88 72"></path>
-                </svg>
-                <div class="brand-lockup text-nivra-burgundy">
-                    <span class="brand-main text-xl font-bold leading-none">Nivra</span>
-                    <span class="brand-sub text-sm font-medium leading-none">Shop</span>
-                </div>
+            <div class="brand-lockup text-nivra-burgundy">
+                <span class="brand-main text-xl font-bold leading-none">Nivra</span>
+                <span class="brand-sub text-sm font-medium leading-none">Shop</span>
             </div>
-
-            <a href="https://www.instagram.com/nivrashop.imp" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white border border-nivra-taupeDark text-xs sm:text-sm font-medium text-nivra-burgundy hover:bg-nivra-taupe/50 transition-colors">
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-                    <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
-                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
-                </svg>
+            <a href="https://www.instagram.com/nivrashop.imp" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full bg-white border border-nivra-taupeDark text-xs sm:text-sm font-medium text-nivra-burgundy">
                 @nivrashop.imp
             </a>
-
-            <p class="text-xs text-nivra-muted">
-                &copy; 2026 Nivra Shop &bull; Productos Importados.
-            </p>
+            <p class="text-xs text-nivra-muted">&copy; 2026 Nivra Shop &bull; Productos Importados.</p>
         </div>
     </footer>
 
-    <!-- ================= 7. CARRITO LATERAL (DRAWER) ================= -->
-    <div id="cart-backdrop" class="fixed inset-0 bg-nivra-ink/40 backdrop-blur-xs z-50 hidden opacity-0 transition-opacity duration-300"></div>
-
+    <!-- ================= 7. CARRITO LATERAL ================= -->
+    <div id="cart-backdrop" class="fixed inset-0 bg-nivra-ink/40 z-50 hidden opacity-0 transition-opacity duration-300"></div>
     <aside id="cart-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-nivra-cream z-50 shadow-2xl transform translate-x-full drawer-transition flex flex-col border-l border-nivra-taupeDark">
-        <div class="flex items-center justify-between px-6 py-5 border-b border-nivra-taupeDark bg-white">
-            <h2 class="font-serif text-2xl font-medium text-nivra-burgundy">Tu Carrito</h2>
-            <button id="cart-close-btn" aria-label="Cerrar carrito" class="p-2 rounded-full hover:bg-nivra-taupe/60 text-nivra-burgundyMuted hover:text-nivra-burgundy transition-colors">
-                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M18 6 6 18"></path>
-                    <path d="m6 6 12 12"></path>
-                </svg>
-            </button>
+        <div class="flex items-center justify-between px-6 py-5 border-b border-nivra-taupeDark">
+            <h3 class="font-serif text-2xl font-medium text-nivra-burgundy">Tu carrito</h3>
+            <button id="cart-close-btn" type="button" class="p-2 rounded-full hover:bg-nivra-taupe text-nivra-burgundy">✕</button>
         </div>
-
-        <div id="cart-items-container" class="flex-1 overflow-y-auto px-6 py-4 space-y-4">
-            <!-- Items generados dinámicamente -->
-        </div>
-
-        <div class="border-t border-nivra-taupeDark px-6 py-5 bg-white space-y-3">
-            <div class="flex items-center justify-between">
-                <span class="text-sm text-nivra-muted">Subtotal estimado</span>
-                <span id="cart-subtotal" class="font-semibold text-xl text-nivra-burgundy">USD 0</span>
+        <div id="cart-items" class="flex-1 overflow-y-auto px-6 py-5 space-y-4"></div>
+        <div class="p-6 border-t border-nivra-taupeDark bg-white space-y-4">
+            <div class="flex items-center justify-between text-base font-semibold text-nivra-burgundy">
+                <span>Total</span>
+                <span id="cart-total">$0</span>
             </div>
-
-            <button id="copy-order-btn" class="w-full py-3.5 px-6 rounded-full bg-nivra-burgundy hover:bg-nivra-burgundyHover text-nivra-cream text-sm font-medium tracking-wide transition-all flex items-center justify-center gap-2 disabled:opacity-45 disabled:cursor-not-allowed">
-                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                    <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
-                    <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
-                </svg>
-                Copiar resumen del pedido
+            <button id="copy-cart-btn" type="button" class="w-full py-3 rounded-full bg-nivra-burgundy hover:bg-nivra-burgundyHover text-nivra-cream text-sm font-medium">
+                Copiar resumen para @nivrashop.imp
             </button>
-
-            <a href="https://www.instagram.com/nivrashop.imp" target="_blank" rel="noopener noreferrer" class="w-full py-3 px-6 rounded-full border border-nivra-burgundy text-nivra-burgundy hover:bg-nivra-taupe/50 text-sm font-medium transition-all flex items-center justify-center gap-2">
-                Enviar por Instagram (@nivrashop.imp)
-            </a>
+            <button id="clear-cart-btn" type="button" class="w-full py-2.5 rounded-full border border-nivra-taupeDark text-nivra-burgundy text-xs font-medium">
+                Vaciar carrito
+            </button>
         </div>
     </aside>
 
-    <!-- Notificación Toast -->
-    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 bg-nivra-burgundy text-nivra-cream px-5 py-2.5 rounded-full text-xs font-medium shadow-lg opacity-0 pointer-events-none transition-all duration-300 translate-y-2 flex items-center gap-2">
-        <span class="w-1.5 h-1.5 rounded-full bg-nivra-taupeDark"></span>
-        <span id="toast-message">Agregado al carrito</span>
-    </div>
-
-    <!-- ================= LÓGICA JAVASCRIPT ================= -->
     <script>
-        const USD_TO_ARS = 1250; // Tipo de cambio de referencia editable
-
-        // Catálogo de 8 productos importados de ejemplo
-        const products = [
-            {
-                id: 1,
-                brand: "Lattafa",
-                name: "Khamrah Eau de Parfum",
-                description: "Fragancia árabe unisex dulce y especiada, 100 ml.",
-                category: "Perfumería",
-                priceUSD: 42,
-                stock: "En stock",
-                image: "https://placehold.co/600x700/EDE7E3/4E110B?text=Lattafa+Khamrah"
-            },
-            {
-                id: 2,
-                brand: "Carolina Herrera",
-                name: "Good Girl Blush EDP",
-                description: "Notas de peonía, vainilla y bergamota, 80 ml.",
-                category: "Perfumería",
-                priceUSD: 118,
-                stock: "Últimas unidades",
-                image: "https://placehold.co/600x700/EDE7E3/4E110B?text=Good+Girl+Blush"
-            },
-            {
-                id: 3,
-                brand: "Apple",
-                name: "AirPods Pro (2da Gen)",
-                description: "Cancelación activa de ruido, estuche USB-C original.",
-                category: "Tecnología",
-                priceUSD: 235,
-                stock: "En stock",
-                image: "https://placehold.co/600x700/EDE7E3/4E110B?text=AirPods+Pro+2"
-            },
-            {
-                id: 4,
-                brand: "CeraVe",
-                name: "Foaming Facial Cleanser",
-                description: "Limpiador espumoso con ceramidas y niacinamida, 473 ml.",
-                category: "Cuidado Personal",
-                priceUSD: 28,
-                stock: "En stock",
-                image: "https://placehold.co/600x700/EDE7E3/4E110B?text=CeraVe+Cleanser"
-            },
-            {
-                id: 5,
-                brand: "Rhode",
-                name: "Peptide Lip Treatment",
-                description: "Bálsamo hidratante con péptidos, acabado brillante.",
-                category: "Cuidado Personal",
-                priceUSD: 26,
-                stock: "En stock",
-                image: "https://placehold.co/600x700/EDE7E3/4E110B?text=Rhode+Lip+Balm"
-            },
-            {
-                id: 6,
-                brand: "Stanley",
-                name: "Quencher H2.0 FlowState",
-                description: "Vaso térmico 1.18 L en acero inoxidable, tono crema.",
-                category: "Accesorios",
-                priceUSD: 62,
-                stock: "En stock",
-                image: "https://placehold.co/600x700/EDE7E3/4E110B?text=Stanley+Quencher"
-            },
-            {
-                id: 7,
-                brand: "JBL",
-                name: "Flip 6 Bluetooth",
-                description: "Parlante portátil resistente al agua y polvo, 12 hs batería.",
-                category: "Tecnología",
-                priceUSD: 115,
-                stock: "En stock",
-                image: "https://placehold.co/600x700/EDE7E3/4E110B?text=JBL+Flip+6"
-            },
-            {
-                id: 8,
-                brand: "Bath & Body Works",
-                name: "Vela Aromática 3 Mechas",
-                description: "Aroma cálido vanilla & sándalo, 411 g de larga duración.",
-                category: "Hogar",
-                priceUSD: 32,
-                stock: "En stock",
-                image: "https://placehold.co/600x700/EDE7E3/4E110B?text=Vela+3+Mechas"
-            }
+        const PRODUCTS = [
+            { id: 1, name: "Body Splash Coconut Passion Shimmer", brand: "Victoria's Secret", category: "Body Splash", priceARS: 32000, stock: 7, desc: "Edición shimmer en stock." },
+            { id: 2, name: "Body Splash Love Spell Shimmer", brand: "Victoria's Secret", category: "Body Splash", priceARS: 32000, stock: 4, desc: "Edición shimmer en stock." },
+            { id: 3, name: "Body Splash Love Spell", brand: "Victoria's Secret", category: "Body Splash", priceARS: 32000, stock: 3, desc: "Versión normal en stock." },
+            { id: 4, name: "Body Splash Pure Seduction", brand: "Victoria's Secret", category: "Body Splash", priceARS: 32000, stock: 6, desc: "En stock inmediato." },
+            { id: 5, name: "Body Splash Temptation", brand: "Victoria's Secret", category: "Body Splash", priceARS: 32000, stock: 1, desc: "Última unidad en stock." },
+            { id: 6, name: "Crema Cashmere Fleur", brand: "Stock Importado", category: "Cremas", priceARS: 32000, stock: 1, desc: "Última unidad en stock." },
+            { id: 7, name: "Crema Velvet Petals Shimmer", brand: "Stock Importado", category: "Cremas", priceARS: 32000, stock: 1, desc: "Edición shimmer · última unidad." },
+            { id: 8, name: "Combo Termo 1L + Mate + Bombilla", brand: "Combo Importado", category: "Combos", priceARS: 28000, stock: 1, desc: "Combo completo · 1 unidad." }
         ];
 
-        // Estado
-        let cart = [];
         let activeCategory = "Todos";
-        let searchQuery = "";
-        let currency = "USD";
+        let cart = [];
 
-        // Referencias DOM
-        const productsGrid = document.getElementById("products-grid");
-        const emptyState = document.getElementById("empty-state");
-        const searchInput = document.getElementById("search-input");
-        const filterButtons = document.querySelectorAll(".filter-btn");
-        const currencyUsdBtn = document.getElementById("currency-usd");
-        const currencyArsBtn = document.getElementById("currency-ars");
-        const rateNote = document.getElementById("rate-note");
+        const fmtARS = (n) => `$${Number(n).toLocaleString("es-AR")}`;
 
-        const cartDrawer = document.getElementById("cart-drawer");
-        const cartBackdrop = document.getElementById("cart-backdrop");
-        const cartToggleBtn = document.getElementById("cart-toggle-btn");
-        const cartCloseBtn = document.getElementById("cart-close-btn");
-        const cartItemsContainer = document.getElementById("cart-items-container");
-        const cartCountEl = document.getElementById("cart-count");
-        const cartSubtotalEl = document.getElementById("cart-subtotal");
-        const copyOrderBtn = document.getElementById("copy-order-btn");
-
-        const customOrderForm = document.getElementById("custom-order-form");
-        const customOrderResult = document.getElementById("custom-order-result");
-        const customOrderText = document.getElementById("custom-order-text");
-        const copyCustomBtn = document.getElementById("copy-custom-btn");
-
-        const mobileMenuBtn = document.getElementById("mobile-menu-btn");
-        const mobileMenu = document.getElementById("mobile-menu");
-        const toast = document.getElementById("toast");
-        const toastMessage = document.getElementById("toast-message");
-
-        // Formato de precio según moneda
-        function formatPrice(priceUSD) {
-            if (currency === "USD") {
-                return `USD ${priceUSD}`;
-            }
-            const ars = Math.round(priceUSD * USD_TO_ARS);
-            return `$ ${ars.toLocaleString("es-AR")}`;
-        }
-
-        // Copiar al portapapeles (seguro en iFrames)
-        function copyToClipboard(text) {
-            const textarea = document.createElement("textarea");
-            textarea.value = text;
-            textarea.style.position = "fixed";
-            textarea.style.opacity = "0";
-            document.body.appendChild(textarea);
-            textarea.select();
-            try {
-                document.execCommand("copy");
-            } catch (e) {
-                console.error(e);
-            } finally {
-                document.body.removeChild(textarea);
-            }
-        }
-
-        // Notificación Toast
-        let toastTimer;
-        function showToast(msg) {
-            toastMessage.textContent = msg;
-            toast.classList.remove("opacity-0", "translate-y-2");
-            clearTimeout(toastTimer);
-            toastTimer = setTimeout(() => {
-                toast.classList.add("opacity-0", "translate-y-2");
-            }, 2400);
-        }
-
-        // Renderizar catálogo
         function renderProducts() {
-            const q = searchQuery.toLowerCase();
-            const filtered = products.filter(p => {
-                const matchCat = activeCategory === "Todos" || p.category === activeCategory;
-                const matchSearch = p.name.toLowerCase().includes(q) || p.brand.toLowerCase().includes(q) || p.description.toLowerCase().includes(q);
-                return matchCat && matchSearch;
-            });
+            const q = document.getElementById("search-input").value.trim().toLowerCase();
+            const filtered = PRODUCTS.filter(p =>
+                (activeCategory === "Todos" || p.category === activeCategory) &&
+                (!q || p.name.toLowerCase().includes(q) || p.brand.toLowerCase().includes(q))
+            );
 
-            if (filtered.length === 0) {
-                productsGrid.innerHTML = "";
-                emptyState.classList.remove("hidden");
-                return;
-            }
+            const grid = document.getElementById("products-grid");
+            const empty = document.getElementById("empty-state");
+            empty.classList.toggle("hidden", filtered.length > 0);
 
-            emptyState.classList.add("hidden");
-            productsGrid.innerHTML = filtered.map(product => `
-                <article class="group bg-nivra-cream rounded-2xl border border-nivra-taupeDark/80 overflow-hidden flex flex-col hover:border-nivra-burgundy/40 hover:shadow-md transition-all duration-300">
-                    <div class="relative aspect-[4/5] bg-nivra-taupe/50 overflow-hidden">
-                        <img 
-                            src="${product.image}" 
-                            alt="${product.brand} ${product.name}"
-                            loading="lazy"
-                            onerror="this.src='https://placehold.co/600x700/EDE7E3/4E110B?text=Nivra+Shop'"
-                            class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
-                        >
-                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-white/92 text-[10px] font-medium tracking-wider uppercase text-nivra-burgundy border border-nivra-taupeDark/60">
-                            ${product.stock}
-                        </span>
-                    </div>
-                    <div class="p-5 flex-1 flex flex-col bg-white">
-                        <p class="text-[10px] font-medium uppercase tracking-[0.14em] text-nivra-burgundyMuted mb-1">${product.brand} &bull; ${product.category}</p>
-                        <h3 class="font-serif text-xl font-semibold text-nivra-burgundy leading-snug mb-1.5">${product.name}</h3>
-                        <p class="text-xs text-nivra-muted leading-relaxed mb-4">${product.description}</p>
-
-                        <div class="mt-auto pt-3 border-t border-nivra-taupe flex items-center justify-between gap-2">
-                            <span class="text-base font-semibold text-nivra-burgundy">${formatPrice(product.priceUSD)}</span>
-                            <button 
-                                onclick="addToCart(${product.id})"
-                                class="px-3.5 py-2 rounded-full bg-nivra-burgundy hover:bg-nivra-burgundyHover text-nivra-cream text-xs font-medium transition-colors"
-                            >
-                                Agregar al carrito
-                            </button>
+            grid.innerHTML = filtered.map(p => `
+                <article class="bg-nivra-cream/60 border border-nivra-taupeDark/80 rounded-2xl p-5 flex flex-col justify-between gap-4">
+                    <div>
+                        <div class="flex items-center justify-between text-[11px] uppercase tracking-wider text-nivra-burgundyMuted mb-2">
+                            <span>${p.category}</span>
+                            <span>Stock: ${p.stock}</span>
                         </div>
+                        <h3 class="font-serif text-2xl font-medium text-nivra-burgundy leading-snug">${p.name}</h3>
+                        <p class="text-xs text-nivra-muted mt-1">${p.desc}</p>
+                    </div>
+                    <div>
+                        <p class="text-lg font-semibold text-nivra-burgundy mb-3">${fmtARS(p.priceARS)}</p>
+                        <button type="button" onclick="addToCart(${p.id})" class="w-full py-2.5 rounded-full bg-nivra-burgundy hover:bg-nivra-burgundyHover text-nivra-cream text-xs font-medium">
+                            Agregar al carrito
+                        </button>
                     </div>
                 </article>
             `).join("");
         }
 
-        // Funciones de carrito
-        window.addToCart = function(productId) {
-            const product = products.find(p => p.id === productId);
-            if (!product) return;
-
-            const existing = cart.find(i => i.id === productId);
-            if (existing) {
-                existing.qty += 1;
+        function addToCart(id) {
+            const prod = PRODUCTS.find(p => p.id === id);
+            if (!prod) return;
+            const item = cart.find(c => c.id === id);
+            if (item) {
+                if (item.qty >= prod.stock) return alert(`Solo hay ${prod.stock} disponible(s).`);
+                item.qty += 1;
             } else {
-                cart.push({ ...product, qty: 1 });
+                cart.push({ ...prod, qty: 1 });
             }
+            renderCart();
+            openCart();
+        }
 
-            updateCartUI();
-            showToast(`Agregaste ${product.brand} ${product.name}`);
-            cartCountEl.classList.add("scale-125");
-            setTimeout(() => cartCountEl.classList.remove("scale-125"), 200);
-        };
+        function renderCart() {
+            const totalQty = cart.reduce((s, i) => s + i.qty, 0);
+            const totalARS = cart.reduce((s, i) => s + i.priceARS * i.qty, 0);
+            document.getElementById("cart-count").textContent = totalQty;
+            document.getElementById("cart-total").textContent = fmtARS(totalARS);
 
-        window.updateQty = function(productId, delta) {
-            const item = cart.find(i => i.id === productId);
-            if (!item) return;
-            item.qty += delta;
-            if (item.qty <= 0) {
-                cart = cart.filter(i => i.id !== productId);
-            }
-            updateCartUI();
-        };
-
-        window.removeItem = function(productId) {
-            cart = cart.filter(i => i.id !== productId);
-            updateCartUI();
-        };
-
-        function updateCartUI() {
-            const totalItems = cart.reduce((sum, i) => sum + i.qty, 0);
-            const totalUSD = cart.reduce((sum, i) => sum + (i.priceUSD * i.qty), 0);
-
-            cartCountEl.textContent = totalItems;
-            cartSubtotalEl.textContent = formatPrice(totalUSD);
-            copyOrderBtn.disabled = cart.length === 0;
-
-            if (cart.length === 0) {
-                cartItemsContainer.innerHTML = `
-                    <div class="h-full flex flex-col items-center justify-center text-center py-12">
-                        <div class="w-16 h-16 rounded-full bg-white border border-nivra-taupeDark flex items-center justify-center text-nivra-taupeDark mb-4">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
-                                <path d="M3 6h18"></path>
-                                <path d="M16 10a4 4 0 0 1-8 0"></path>
-                            </svg>
-                        </div>
-                        <p class="font-serif text-xl text-nivra-burgundy mb-1">Tu carrito está vacío</p>
-                        <p class="text-xs text-nivra-muted max-w-[210px]">Agregá productos del catálogo para armar tu pedido.</p>
-                    </div>
-                `;
+            const box = document.getElementById("cart-items");
+            if (!cart.length) {
+                box.innerHTML = `<p class="text-sm text-nivra-muted text-center py-10">Tu carrito está vacío.</p>`;
                 return;
             }
-
-            cartItemsContainer.innerHTML = cart.map(item => `
-                <div class="flex gap-3.5 p-3 bg-white rounded-2xl border border-nivra-taupeDark/70">
-                    <img src="${item.image}" alt="${item.name}" class="w-16 h-20 object-cover rounded-xl bg-nivra-taupe/40 flex-shrink-0">
-                    <div class="flex-1 flex flex-col justify-between">
-                        <div class="flex items-start justify-between gap-2">
-                            <div>
-                                <p class="text-[10px] uppercase tracking-wider text-nivra-burgundyMuted">${item.brand}</p>
-                                <h4 class="font-serif text-base font-semibold text-nivra-burgundy leading-tight">${item.name}</h4>
-                            </div>
-                            <button onclick="removeItem(${item.id})" aria-label="Eliminar" class="text-nivra-muted hover:text-nivra-burgundy p-1 transition-colors">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M3 6h18"></path>
-                                    <path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path>
-                                </svg>
-                            </button>
-                        </div>
-
-                        <div class="flex items-center justify-between mt-2">
-                            <div class="inline-flex items-center border border-nivra-taupeDark rounded-full bg-nivra-cream">
-                                <button onclick="updateQty(${item.id}, -1)" class="w-7 h-7 flex items-center justify-center text-nivra-burgundy hover:bg-nivra-taupe/60 rounded-l-full">−</button>
-                                <span class="text-xs font-semibold w-6 text-center text-nivra-burgundy">${item.qty}</span>
-                                <button onclick="updateQty(${item.id}, 1)" class="w-7 h-7 flex items-center justify-center text-nivra-burgundy hover:bg-nivra-taupe/60 rounded-r-full">+</button>
-                            </div>
-                            <span class="text-sm font-semibold text-nivra-burgundy">${formatPrice(item.priceUSD * item.qty)}</span>
-                        </div>
+            box.innerHTML = cart.map(i => `
+                <div class="bg-white border border-nivra-taupeDark rounded-xl p-4 flex items-center justify-between gap-3">
+                    <div>
+                        <p class="text-sm font-medium text-nivra-burgundy">${i.name}</p>
+                        <p class="text-xs text-nivra-muted">${i.qty} x ${fmtARS(i.priceARS)}</p>
                     </div>
+                    <strong class="text-sm text-nivra-burgundy">${fmtARS(i.qty * i.priceARS)}</strong>
                 </div>
             `).join("");
         }
 
-        // Abrir / cerrar carrito
+        const backdrop = document.getElementById("cart-backdrop");
+        const drawer = document.getElementById("cart-drawer");
         function openCart() {
-            cartBackdrop.classList.remove("hidden");
-            setTimeout(() => cartBackdrop.classList.remove("opacity-0"), 10);
-            cartDrawer.classList.remove("translate-x-full");
-            document.body.classList.add("overflow-hidden");
+            backdrop.classList.remove("hidden");
+            requestAnimationFrame(() => { backdrop.classList.remove("opacity-0"); drawer.classList.remove("translate-x-full"); });
         }
         function closeCart() {
-            cartDrawer.classList.add("translate-x-full");
-            cartBackdrop.classList.add("opacity-0");
-            setTimeout(() => {
-                cartBackdrop.classList.add("hidden");
-                document.body.classList.remove("overflow-hidden");
-            }, 300);
+            drawer.classList.add("translate-x-full");
+            backdrop.classList.add("opacity-0");
+            setTimeout(() => backdrop.classList.add("hidden"), 300);
         }
 
-        cartToggleBtn.addEventListener("click", openCart);
-        cartCloseBtn.addEventListener("click", closeCart);
-        cartBackdrop.addEventListener("click", closeCart);
+        document.getElementById("cart-toggle-btn").addEventListener("click", openCart);
+        document.getElementById("cart-close-btn").addEventListener("click", closeCart);
+        backdrop.addEventListener("click", closeCart);
+        document.getElementById("clear-cart-btn").addEventListener("click", () => { cart = []; renderCart(); });
 
-        // Copiar resumen del carrito
-        copyOrderBtn.addEventListener("click", () => {
-            if (cart.length === 0) return;
-            const totalUSD = cart.reduce((sum, i) => sum + (i.priceUSD * i.qty), 0);
-            const lines = cart.map(i => `• ${i.qty}x ${i.brand} ${i.name} (${formatPrice(i.priceUSD * i.qty)})`).join("\n");
-            const message = `Hola Nivra Shop! Quiero confirmar el siguiente pedido:\n\n${lines}\n\nSubtotal estimado: ${formatPrice(totalUSD)}\n¿Me confirman stock y coordinación de entrega?`;
-            copyToClipboard(message);
-            showToast("Resumen copiado listo para pegar en IG / WhatsApp");
+        document.getElementById("copy-cart-btn").addEventListener("click", async () => {
+            if (!cart.length) return alert("Agregá un producto primero.");
+            const lines = cart.map(i => `- ${i.qty}x ${i.name} (${fmtARS(i.qty * i.priceARS)})`);
+            const total = cart.reduce((s, i) => s + i.qty * i.priceARS, 0);
+            const msg = `Hola Nivra Shop (@nivrashop.imp), quiero pedir:\n${lines.join("\n")}\nTotal: ${fmtARS(total)}`;
+            await navigator.clipboard.writeText(msg);
+            alert("Resumen copiado. Pegalo en el MD de @nivrashop.imp.");
         });
 
-        // Filtros por categoría
-        filterButtons.forEach(btn => {
+        document.querySelectorAll(".filter-btn").forEach(btn => {
             btn.addEventListener("click", () => {
-                filterButtons.forEach(b => {
-                    b.classList.remove("bg-nivra-burgundy", "text-nivra-cream");
-                    b.classList.add("bg-nivra-cream", "text-nivra-burgundy", "border", "border-nivra-taupeDark");
-                });
-                btn.classList.remove("bg-nivra-cream", "text-nivra-burgundy", "border", "border-nivra-taupeDark");
-                btn.classList.add("bg-nivra-burgundy", "text-nivra-cream");
                 activeCategory = btn.dataset.category;
+                document.querySelectorAll(".filter-btn").forEach(b => {
+                    b.className = "filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap bg-nivra-cream text-nivra-burgundy border border-nivra-taupeDark";
+                });
+                btn.className = "filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap bg-nivra-burgundy text-nivra-cream";
                 renderProducts();
             });
         });
 
-        // Buscador
-        searchInput.addEventListener("input", e => {
-            searchQuery = e.target.value;
-            renderProducts();
-        });
+        document.getElementById("search-input").addEventListener("input", renderProducts);
 
-        // Toggle moneda USD / ARS
-        currencyUsdBtn.addEventListener("click", () => {
-            currency = "USD";
-            currencyUsdBtn.classList.add("bg-nivra-burgundy", "text-nivra-cream", "font-semibold");
-            currencyUsdBtn.classList.remove("text-nivra-burgundyMuted");
-            currencyArsBtn.classList.remove("bg-nivra-burgundy", "text-nivra-cream", "font-semibold");
-            currencyArsBtn.classList.add("text-nivra-burgundyMuted");
-            rateNote.classList.add("hidden");
-            renderProducts();
-            updateCartUI();
+        document.getElementById("mobile-menu-btn").addEventListener("click", () => {
+            document.getElementById("mobile-menu").classList.toggle("hidden");
         });
-        currencyArsBtn.addEventListener("click", () => {
-            currency = "ARS";
-            currencyArsBtn.classList.add("bg-nivra-burgundy", "text-nivra-cream", "font-semibold");
-            currencyArsBtn.classList.remove("text-nivra-burgundyMuted");
-            currencyUsdBtn.classList.remove("bg-nivra-burgundy", "text-nivra-cream", "font-semibold");
-            currencyUsdBtn.classList.add("text-nivra-burgundyMuted");
-            rateNote.classList.remove("hidden");
-            renderProducts();
-            updateCartUI();
-        });
+        document.querySelectorAll(".mobile-nav-link").forEach(a => a.addEventListener("click", () => {
+            document.getElementById("mobile-menu").classList.add("hidden");
+        }));
 
-        // Formulario Encargo a pedido
-        customOrderForm.addEventListener("submit", e => {
+        document.getElementById("custom-order-form").addEventListener("submit", (e) => {
             e.preventDefault();
-            const product = document.getElementById("order-product").value.trim();
-            const qty = document.getElementById("order-qty").value;
-            const contact = document.getElementById("order-contact").value.trim();
-            const notes = document.getElementById("order-notes").value.trim();
-
-            let msg = `Hola Nivra Shop! Quiero hacer un encargo a pedido:\n\n• Producto: ${product}\n• Cantidad: ${qty}\n• Contacto: ${contact}`;
-            if (notes) msg += `\n• Notas: ${notes}`;
-            msg += `\n\n¡Muchas gracias!`;
-
-            customOrderText.textContent = msg;
-            customOrderResult.classList.remove("hidden");
-            customOrderResult.scrollIntoView({ behavior: "smooth", block: "nearest" });
+            const text = [
+                "Encargo Nivra Shop (@nivrashop.imp)",
+                `Producto: ${document.getElementById("order-product").value}`,
+                `Cantidad: ${document.getElementById("order-qty").value}`,
+                `Contacto: ${document.getElementById("order-contact").value}`,
+                `Notas: ${document.getElementById("order-notes").value || "-"}`
+            ].join("\n");
+            document.getElementById("custom-order-text").textContent = text;
+            document.getElementById("custom-order-result").classList.remove("hidden");
         });
 
-        copyCustomBtn.addEventListener("click", () => {
-            copyToClipboard(customOrderText.textContent);
-            showToast("Mensaje de encargo copiado");
+        document.getElementById("copy-custom-btn").addEventListener("click", async () => {
+            const text = document.getElementById("custom-order-text").textContent;
+            await navigator.clipboard.writeText(text);
+            alert("Mensaje copiado.");
         });
 
-        // Menú móvil
-        mobileMenuBtn.addEventListener("click", () => {
-            mobileMenu.classList.toggle("hidden");
-        });
-        document.querySelectorAll(".mobile-nav-link").forEach(link => {
-            link.addEventListener("click", () => mobileMenu.classList.add("hidden"));
-        });
-
-        // Inicializar
         renderProducts();
-        updateCartUI();
+        renderCart();
     </script>
 </body>
 </html>
